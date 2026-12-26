@@ -1,0 +1,7 @@
+.env
+bot_token.txt
+offset.txt
+*.tmp
+*.jsonl
+__pycache__/
+*.pyc
